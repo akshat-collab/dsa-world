@@ -1,0 +1,6 @@
+services:
+  algoforge:
+    build: .
+    ports:
+      - "3000:80"
+    container_name: algoforge
